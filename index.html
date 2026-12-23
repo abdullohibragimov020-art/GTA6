@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VICE CITY VI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#">VICE <span>CITY VI</span></a>
+  <nav>
+    <a href="#world">WORLD</a>
+    <a href="#characters">CHARACTERS</a>
+    <a href="#about">ABOUT</a>
+  </nav>
+  <button class="menu-btn" id="menuBtn">☰</button>
+</header>
+
+<section class="hero" id="world">
+  <div class="sun"></div>
+  <div class="city"></div>
+  <div class="hero-content">
+    <p class="eyebrow">WELCOME TO THE CITY</p>
+    <h1>VICE<br><span>CITY VI</span></h1>
+    <p class="lead">Neon lights. Endless nights.<br>Write your own story.</p>
+    <button class="primary" id="exploreBtn">EXPLORE THE CITY ↗</button>
+    <a class="link" href="#characters">MEET THE CHARACTERS ↓</a>
+  </div>
+  <div class="bottom">FAN-MADE CONCEPT WEBSITE · MIAMI INSPIRED</div>
+</section>
+
+<section class="about" id="about">
+  <p>01 / THE EXPERIENCE</p>
+  <h2>A CITY THAT<br><span>NEVER SLEEPS.</span></h2>
+  <p>Discover a vibrant coastal world inspired by Vice City.</p>
+  <div class="stats">
+    <div><b>24/7</b><small>CITY LIFE</small></div>
+    <div><b>∞</b><small>POSSIBILITIES</small></div>
+    <div><b>VI</b><small>NEW CHAPTER</small></div>
+  </div>
+</section>
+
+<section class="characters" id="characters">
+  <p>02 / THE PEOPLE</p>
+  <h2>MEET THE<br><span>CHARACTERS.</span></h2>
+  <div class="cards">
+    <article class="card active" data-character="jason">
+      <div class="portrait jason">J</div>
+      <h3>JASON</h3><small>THE OUTSIDER</small>
+    </article>
+    <article class="card" data-character="lucia">
+      <div class="portrait lucia">L</div>
+      <h3>LUCIA</h3><small>THE SURVIVOR</small>
+    </article>
+    <article class="card" data-character="custom">
+      <div class="portrait custom">?</div>
+      <h3>YOUR STORY</h3><small>CREATE YOUR PATH</small>
+    </article>
+  </div>
+  <div class="profile">
+    <b id="profileName">JASON</b>
+    <p id="profileText">A new face in a city full of possibilities.</p>
+  </div>
+</section>
+
+<section class="ending">
+  <p>THE CITY IS CALLING</p>
+  <h2>MAKE YOUR<br><span>OWN LEGEND.</span></h2>
+  <button class="primary" id="storyBtn">START YOUR STORY ↗</button>
+</section>
+
+<footer>
+  VICE CITY VI © 2026
+  <span>UNOFFICIAL FAN-MADE CONCEPT</span>
+</footer>
+
+<div class="modal" id="modal">
+  <div class="modal-box">
+    <button id="closeModal" class="close">×</button>
+    <p>VICE CITY // CONCEPT</p>
+    <h2>YOUR STORY<br><span>STARTS HERE.</span></h2>
+    <p>This is a fan-made GTA VI inspired website.</p>
+    <button class="primary" id="okModal">LET'S GO</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
